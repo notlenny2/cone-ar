@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420">
+  <rect width="1200" height="420" fill="transparent"/>
+  <g transform="translate(80,40) scale(.65)">
+    <path d="M106 90c36-48 108-70 169-51 64 20 104 78 99 140-2 20-9 40-21 58L256 430 159 237c-31-47-52-100-53-147Z" fill="url(#scoop)" stroke="#08233F" stroke-width="22"/>
+    <path d="M166 236h180L256 430Z" fill="url(#cone)" stroke="#08233F" stroke-width="18"/>
+    <path d="M198 270l97 97M236 244l81 81M177 318l59-59M205 360l95-95M237 405l71-71" stroke="#C9873D" stroke-width="10" opacity=".55"/>
+    <path d="M107 90c25 50 86 78 149 78s123-28 148-78" stroke="#08233F" stroke-width="22" opacity=".95"/>
+    <path d="M151 111c26-34 74-48 116-37" stroke="white" stroke-width="16" opacity=".9"/>
+    <circle cx="256" cy="250" r="12" fill="#49E7F2" stroke="#08233F" stroke-width="8"/>
+    <path d="M358 64c36 19 64 51 80 91M394 36c50 27 88 72 109 127" stroke="#70B8FF" stroke-width="18"/>
+  </g>
+  <text x="410" y="190" font-family="Avenir Next, Montserrat, Arial Rounded MT Bold, sans-serif" font-size="116" font-weight="800" fill="#08233F">Cone-</text>
+  <text x="740" y="190" font-family="Avenir Next, Montserrat, Arial Rounded MT Bold, sans-serif" font-size="116" font-weight="800" fill="#F75B8A">Ar</text>
+  <text x="415" y="260" font-family="Avenir Next, Montserrat, sans-serif" font-size="30" font-weight="700" letter-spacing="10" fill="#08233F">FIND ICE CREAM TRUCKS NEAR YOU</text>
+</svg>

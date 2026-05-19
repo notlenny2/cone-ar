@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 64" width="60" height="64">
+  <defs>
+    <linearGradient id="stWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8E8"/>
+      <stop offset="100%" stop-color="#F4BE69"/>
+    </linearGradient>
+    <linearGradient id="stScoop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff7fa8"/>
+      <stop offset="100%" stop-color="#F75B8A"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="34" width="32" height="22" rx="2" fill="url(#stWall)" stroke="#08233F" stroke-width="1.6"/>
+  <rect x="12" y="30" width="36" height="6" fill="#F75B8A" stroke="#08233F" stroke-width="1.4"/>
+  <line x1="20" y1="30" x2="20" y2="36" stroke="#FFF8E8" stroke-width="1.4"/>
+  <line x1="28" y1="30" x2="28" y2="36" stroke="#FFF8E8" stroke-width="1.4"/>
+  <line x1="36" y1="30" x2="36" y2="36" stroke="#FFF8E8" stroke-width="1.4"/>
+  <line x1="44" y1="30" x2="44" y2="36" stroke="#FFF8E8" stroke-width="1.4"/>
+  <rect x="26" y="44" width="8" height="12" rx="1" fill="#49E7F2" stroke="#08233F" stroke-width="1.2"/>
+  <circle cx="32" cy="50" r="0.7" fill="#08233F"/>
+  <rect x="17" y="40" width="6" height="6" fill="#49E7F2" stroke="#08233F" stroke-width="1"/>
+  <rect x="37" y="40" width="6" height="6" fill="#49E7F2" stroke="#08233F" stroke-width="1"/>
+  <g transform="translate(30,4)">
+    <path d="M-5 16 L5 16 L0 26 Z" fill="#F4BE69" stroke="#08233F" stroke-width="1.4"/>
+    <circle cx="0" cy="11" r="6" fill="url(#stScoop)" stroke="#08233F" stroke-width="1.4"/>
+    <circle cx="0" cy="11" r="1.1" fill="#49E7F2"/>
+  </g>
+</svg>

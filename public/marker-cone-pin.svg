@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="44" height="44">
+  <defs>
+    <linearGradient id="cpScoop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7fa8"/>
+      <stop offset="1" stop-color="#F75B8A"/>
+    </linearGradient>
+    <linearGradient id="cpCone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd98d"/>
+      <stop offset="1" stop-color="#F4BE69"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M106 90c36-48 108-70 169-51 64 20 104 78 99 140-2 20-9 40-21 58L256 430 159 237c-31-47-52-100-53-147Z" fill="url(#cpScoop)" stroke="#08233F" stroke-width="22"/>
+    <path d="M166 236h180L256 430Z" fill="url(#cpCone)" stroke="#08233F" stroke-width="18"/>
+    <path d="M198 270l97 97M236 244l81 81M177 318l59-59M205 360l95-95M237 405l71-71" stroke="#C9873D" stroke-width="10" opacity=".55"/>
+    <path d="M107 90c25 50 86 78 149 78s123-28 148-78" stroke="#08233F" stroke-width="22" opacity=".95"/>
+    <path d="M151 111c26-34 74-48 116-37" stroke="white" stroke-width="16" opacity=".9"/>
+    <circle cx="256" cy="250" r="12" fill="#49E7F2" stroke="#08233F" stroke-width="8"/>
+  </g>
+</svg>

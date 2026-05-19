@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 50" width="60" height="50">
+  <defs>
+    <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8E8"/>
+      <stop offset="100%" stop-color="#F4BE69"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="18" width="30" height="18" rx="2" fill="#FFF8E8" stroke="#08233F" stroke-width="1.4"/>
+  <rect x="12" y="22" width="30" height="3" fill="#F75B8A"/>
+  <rect x="12" y="25" width="30" height="3" fill="#F4BE69"/>
+  <rect x="12" y="28" width="30" height="3" fill="#49E7F2"/>
+  <path d="M42 20 L50 20 L52 26 L52 36 L42 36 Z" fill="url(#cab)" stroke="#08233F" stroke-width="1.4"/>
+  <rect x="44" y="22" width="6" height="6" fill="#49E7F2" stroke="#08233F" stroke-width="1"/>
+  <circle cx="20" cy="38" r="3.4" fill="#08233F" stroke="#06131F" stroke-width="0.8"/>
+  <circle cx="20" cy="38" r="1.3" fill="#888"/>
+  <circle cx="44" cy="38" r="3.4" fill="#08233F" stroke="#06131F" stroke-width="0.8"/>
+  <circle cx="44" cy="38" r="1.3" fill="#888"/>
+  <g transform="translate(28,2)">
+    <path d="M-4 9 L4 9 L0 17 Z" fill="#F4BE69" stroke="#08233F" stroke-width="1"/>
+    <circle cx="0" cy="6" r="4" fill="#F75B8A" stroke="#08233F" stroke-width="1"/>
+    <circle cx="0" cy="6" r="0.8" fill="#49E7F2"/>
+  </g>
+</svg>

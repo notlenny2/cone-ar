@@ -1,0 +1,4 @@
+.cone-ar-truck-marker { background: transparent !important; border: none !important; }
+.cone-ar-truck-inner { filter: drop-shadow(0 4px 6px rgba(0,0,0,.55)); animation: truckBob 2.4s ease-in-out infinite; transform-origin: center bottom; }
+@keyframes truckBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+.legend-dot-truck { background:#ff3b3b; border:1.5px solid #ff8a8a; box-shadow:0 0 6px rgba(255,91,91,.85); }
